@@ -1,0 +1,80 @@
+{
+  "name": "securedeck-desktop",
+  "productName": "SecureDeck",
+  "version": "1.0.0",
+  "description": "SecureDeck — monitoramento e proteção de rede para Windows",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "dist": "electron-builder --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "44.7.2",
+    "electron-builder": "26.0.12"
+  },
+  "author": "SecureDeck (TCC UNIP Araçatuba)",
+  "build": {
+    "appId": "br.unip.securedeck",
+    "productName": "SecureDeck",
+    "copyright": "SecureDeck",
+    "directories": {
+      "output": "../dist-instalador",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "assets/**"
+    ],
+    "extraResources": [
+      {
+        "from": "../ui/dist",
+        "to": "ui"
+      },
+      {
+        "from": "../service/dist/securedeck-service",
+        "to": "service"
+      },
+      {
+        "from": "../scripts/servico.ps1",
+        "to": "scripts/servico.ps1"
+      },
+      {
+        "from": "assets/icon.ico",
+        "to": "SecureDeck.ico"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "executableName": "SecureDeck"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SecureDeck",
+      "runAfterFinish": true,
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "uninstallDisplayName": "SecureDeck",
+      "artifactName": "SecureDeck-Setup-${version}.${ext}",
+      "include": "build/installer.nsh",
+      "deleteAppDataOnUninstall": false,
+      "language": "1046",
+      "displayLanguageSelector": false
+    }
+  }
+}

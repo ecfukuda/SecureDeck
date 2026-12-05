@@ -1,0 +1,24 @@
+# Dependencies / virtual environments
+node_modules/
+.venv/
+
+# Build output
+dist/
+dist-instalador/
+service/build/
+*.exe
+*.blockmap
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Runtime data, logs and local secrets (never commit)
+logs/
+*.log
+*.db
+*.db-wal
+*.db-shm
+api.key
+.env
