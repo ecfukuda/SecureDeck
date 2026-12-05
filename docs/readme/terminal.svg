@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="342" viewBox="0 0 1000 342">
+<rect x="0.5" y="0.5" width="999" height="341" rx="12" fill="#0D1117" stroke="#30363D"/>
+<path d="M12 0.5h976a12 12 0 0 1 12 12V44H0.5V12.5a12 12 0 0 1 12-12z" fill="#161B22"/>
+<circle cx="26" cy="22" r="6.5" fill="#FF5F57"/><circle cx="48" cy="22" r="6.5" fill="#FEBC2E"/><circle cx="70" cy="22" r="6.5" fill="#28C840"/>
+<text x="500" y="27" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" fill="#8B949E">securedeck — system log</text>
+<g font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" font-size="14.5">
+<text x="28" y="84" style="white-space:pre"><tspan fill="#6E7681">19:45:45</tspan><tspan fill="#E3B341">  WARN</tspan><tspan fill="#79C0FF">  threat  </tspan><tspan fill="#C9D1D9">  Phishing domain blocked: secure-paypa1-audit1794782742.top (score 100)</tspan></text>
+<text x="28" y="112" style="white-space:pre"><tspan fill="#6E7681">19:48:42</tspan><tspan fill="#7EE787">  INFO</tspan><tspan fill="#79C0FF">  firewall</tspan><tspan fill="#C9D1D9">  Security profile changed to LOCKDOWN</tspan></text>
+<text x="28" y="140" style="white-space:pre"><tspan fill="#6E7681">19:48:47</tspan><tspan fill="#FF7B72">  CRIT</tspan><tspan fill="#79C0FF">  firewall</tspan><tspan fill="#C9D1D9">  KILL SWITCH ACTIVATED — all network traffic blocked</tspan></text>
+<text x="28" y="168" style="white-space:pre"><tspan fill="#6E7681">19:49:03</tspan><tspan fill="#E3B341">  WARN</tspan><tspan fill="#79C0FF">  firewall</tspan><tspan fill="#C9D1D9">  Kill switch deactivated</tspan></text>
+<text x="28" y="196" style="white-space:pre"><tspan fill="#6E7681">19:49:27</tspan><tspan fill="#7EE787">  INFO</tspan><tspan fill="#79C0FF">  focus   </tspan><tspan fill="#C9D1D9">  Pomodoro started — session 1</tspan></text>
+<text x="28" y="224" style="white-space:pre"><tspan fill="#6E7681">20:03:29</tspan><tspan fill="#7EE787">  INFO</tspan><tspan fill="#79C0FF">  gateway </tspan><tspan fill="#C9D1D9">  SecureDeck Service 1.0.0-mvp started (admin: True)</tspan></text>
+<text x="28" y="252" style="white-space:pre"><tspan fill="#6E7681">20:03:29</tspan><tspan fill="#7EE787">  INFO</tspan><tspan fill="#79C0FF">  adblock </tspan><tspan fill="#C9D1D9">  DNS server listening on 127.0.0.1:53 and [::1]:53</tspan></text>
+<text x="28" y="280" style="white-space:pre"><tspan fill="#6E7681">20:03:39</tspan><tspan fill="#7EE787">  INFO</tspan><tspan fill="#79C0FF">  adblock </tspan><tspan fill="#C9D1D9">  Windows DNS now points to SecureDeck on: Wi-Fi</tspan></text>
+<text x="28" y="308" style="white-space:pre"><tspan fill="#6E7681">20:03:40</tspan><tspan fill="#7EE787">  INFO</tspan><tspan fill="#79C0FF">  firewall</tspan><tspan fill="#C9D1D9">  Rules reloaded: 3 active rules (3 Windows rules, profile HOME)</tspan></text>
+</g>
+</svg>

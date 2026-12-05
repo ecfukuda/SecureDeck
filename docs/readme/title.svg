@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
+<rect width="1000" height="150" rx="12" fill="#0D1117"/>
+<g font-family="'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace" text-anchor="middle">
+<text x="500" y="88" font-size="64" font-weight="700" fill="#E6EDF3" style="white-space:pre"><tspan fill="#3FB950">&gt;</tspan> securedeck<tspan fill="#3FB950">_</tspan></text>
+<text x="500" y="124" font-size="16" fill="#8B949E" letter-spacing="2">DNS SINKHOLE · PHISHING DETECTION · FIREWALL CONTROL</text>
+</g>
+</svg>
